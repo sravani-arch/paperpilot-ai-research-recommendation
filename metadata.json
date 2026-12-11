@@ -1,0 +1,6 @@
+{
+  "name": "PaperPilot: AI-Powered Research Paper Recommendation System",
+  "description": "Compare lexical retrieval (TF-IDF) against semantic retrieval (Gemini embeddings) for scholarly research paper discovery and IR evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
